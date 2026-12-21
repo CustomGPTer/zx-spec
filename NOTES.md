@@ -1,5 +1,5 @@
-## ZX Spec 1.0.2
+ZX Spec 1.0.3: fixes for saves and controls.
 
-The first release on torusapps.com. A ZX Spectrum emulator with accurate 48K and 128K timing, tape and snapshot loading, an on-screen keyboard, controllers, save states, recording and a Z80 debugger. No internet permission, no adverts, no tracking.
+- Giving a controller button to an action when another action already uses it now swaps the two, with a message, so Fire or a direction can't be switched off without you knowing.
 
-Download ZXSpec.apk below, or from https://torusapps.com/zx-spec/
+Installs over the earlier version and keeps your games, saves and settings.
