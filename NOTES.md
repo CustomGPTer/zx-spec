@@ -1,5 +1,7 @@
-ZX Spec 1.0.3: fixes for saves and controls.
+ZX Spec 1.0.4
 
-- Giving a controller button to an action when another action already uses it now swaps the two, with a message, so Fire or a direction can't be switched off without you knowing.
+New
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- ZX Spec follows your phone's language, or pick one in Settings > Language.
 
-Installs over the earlier version and keeps your games, saves and settings.
+Nothing else has changed. Install over your current ZX Spec to keep everything.
